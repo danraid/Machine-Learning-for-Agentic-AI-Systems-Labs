@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LAB-01",
+    "title": "Introduction to Artificial Intelligence and Machine Learning",
+    "chapter": "01",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": "LAB-02",
+    "title": "Linear Algebra for Machine Learning",
+    "chapter": "02",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-03",
+    "title": "Probability and Statistics",
+    "chapter": "03",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-04",
+    "title": "Calculus, Gradient Descent and Optimisation",
+    "chapter": "04",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-05",
+    "title": "Information Theory and Loss Functions",
+    "chapter": "05",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-06",
+    "title": "Data Analysis and Exploratory Data Analysis",
+    "chapter": "06",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-07",
+    "title": "Data Preprocessing and Feature Engineering",
+    "chapter": "07",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-08",
+    "title": "Linear and Logistic Regression",
+    "chapter": "08",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-09",
+    "title": "Decision Trees and Random Forests",
+    "chapter": "09",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-10",
+    "title": "Gradient Boosting, XGBoost and LightGBM",
+    "chapter": "10",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-11",
+    "title": "Support Vector Machines and Nearest Neighbours",
+    "chapter": "11",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-12",
+    "title": "Clustering and Dimensionality Reduction",
+    "chapter": "12",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-13",
+    "title": "Time-Series Analysis and Forecasting",
+    "chapter": "13",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-14",
+    "title": "Neural Networks and Deep Learning",
+    "chapter": "14",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-15",
+    "title": "Experimental Design and Reproducibility",
+    "chapter": "15",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-16",
+    "title": "Model Evaluation and Statistical Validation",
+    "chapter": "16",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-17",
+    "title": "Hyperparameter Optimisation and AutoML",
+    "chapter": "17",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-18",
+    "title": "Explainability, Uncertainty and Model Reliability",
+    "chapter": "18",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-19",
+    "title": "Data Leakage, Bias and Generalisation",
+    "chapter": "19",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-20",
+    "title": "Large Language Models and Predictive Intelligence",
+    "chapter": "20",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-21",
+    "title": "Agent Architectures and Agent Harness Engineering",
+    "chapter": "21",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-22",
+    "title": "Skills, Presets, Tools and Specialised Subagents",
+    "chapter": "22",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-23",
+    "title": "From Natural Language to Machine Learning Specifications",
+    "chapter": "23",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-24",
+    "title": "Agentic Workflows and Autonomous Experimentation",
+    "chapter": "24",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-25",
+    "title": "Designing an Agentic Machine Learning Platform",
+    "chapter": "25",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-26",
+    "title": "Building the ML Execution Service",
+    "chapter": "26",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-27",
+    "title": "MCP Servers and Machine Learning Tool Contracts",
+    "chapter": "27",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-28",
+    "title": "Autonomous Data and Feature Engineering Agents",
+    "chapter": "28",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-29",
+    "title": "Autonomous Training and Model Selection Agents",
+    "chapter": "29",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-30",
+    "title": "Independent Model Validation Agents",
+    "chapter": "30",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-31",
+    "title": "Predictive Models as Reusable Agent Capabilities",
+    "chapter": "31",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-32",
+    "title": "Containerisation and Computational Isolation",
+    "chapter": "32",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-33",
+    "title": "Distributed Training and CPU/GPU Infrastructure",
+    "chapter": "33",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-34",
+    "title": "Experiment Tracking and Model Registries",
+    "chapter": "34",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-35",
+    "title": "Model Serving and Prediction APIs",
+    "chapter": "35",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-36",
+    "title": "Continuous Monitoring, Drift and Retraining",
+    "chapter": "36",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-37",
+    "title": "Security, Governance and Multi-Tenant Architectures",
+    "chapter": "37",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-38",
+    "title": "Predictive Agent, Model and Skill Routing",
+    "chapter": "38",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-39",
+    "title": "Predicting Agent Failures, Costs and Quality",
+    "chapter": "39",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-40",
+    "title": "Predictive Context and Memory Management",
+    "chapter": "40",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-41",
+    "title": "Benchmarking Predictive Agentic Architectures",
+    "chapter": "41",
+    "status": "PLANNED"
+  },
+  {
+    "id": "LAB-42",
+    "title": "Building a Complete Prompt-to-Prediction Platform",
+    "chapter": "42",
+    "status": "PLANNED"
+  }
+]

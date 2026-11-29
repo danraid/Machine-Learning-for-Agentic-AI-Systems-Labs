@@ -1,0 +1,400 @@
+{
+  "version": "0.1.0",
+  "author": "Daniel Raaid",
+  "language": "en-GB",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Introduction to Artificial Intelligence and Machine Learning",
+      "domain": "foundations",
+      "lab": "LAB-01"
+    },
+    {
+      "id": "02",
+      "title": "Linear Algebra for Machine Learning",
+      "domain": "foundations",
+      "lab": "LAB-02"
+    },
+    {
+      "id": "03",
+      "title": "Probability and Statistics",
+      "domain": "foundations",
+      "lab": "LAB-03"
+    },
+    {
+      "id": "04",
+      "title": "Calculus, Gradient Descent and Optimisation",
+      "domain": "foundations",
+      "lab": "LAB-04"
+    },
+    {
+      "id": "05",
+      "title": "Information Theory and Loss Functions",
+      "domain": "foundations",
+      "lab": "LAB-05"
+    },
+    {
+      "id": "06",
+      "title": "Data Analysis and Exploratory Data Analysis",
+      "domain": "classical",
+      "lab": "LAB-06"
+    },
+    {
+      "id": "07",
+      "title": "Data Preprocessing and Feature Engineering",
+      "domain": "classical",
+      "lab": "LAB-07"
+    },
+    {
+      "id": "08",
+      "title": "Linear and Logistic Regression",
+      "domain": "classical",
+      "lab": "LAB-08"
+    },
+    {
+      "id": "09",
+      "title": "Decision Trees and Random Forests",
+      "domain": "classical",
+      "lab": "LAB-09"
+    },
+    {
+      "id": "10",
+      "title": "Gradient Boosting, XGBoost and LightGBM",
+      "domain": "classical",
+      "lab": "LAB-10"
+    },
+    {
+      "id": "11",
+      "title": "Support Vector Machines and Nearest Neighbours",
+      "domain": "classical",
+      "lab": "LAB-11"
+    },
+    {
+      "id": "12",
+      "title": "Clustering and Dimensionality Reduction",
+      "domain": "classical",
+      "lab": "LAB-12"
+    },
+    {
+      "id": "13",
+      "title": "Time-Series Analysis and Forecasting",
+      "domain": "classical",
+      "lab": "LAB-13"
+    },
+    {
+      "id": "14",
+      "title": "Neural Networks and Deep Learning",
+      "domain": "classical",
+      "lab": "LAB-14"
+    },
+    {
+      "id": "15",
+      "title": "Experimental Design and Reproducibility",
+      "domain": "evaluation",
+      "lab": "LAB-15"
+    },
+    {
+      "id": "16",
+      "title": "Model Evaluation and Statistical Validation",
+      "domain": "evaluation",
+      "lab": "LAB-16"
+    },
+    {
+      "id": "17",
+      "title": "Hyperparameter Optimisation and AutoML",
+      "domain": "evaluation",
+      "lab": "LAB-17"
+    },
+    {
+      "id": "18",
+      "title": "Explainability, Uncertainty and Model Reliability",
+      "domain": "evaluation",
+      "lab": "LAB-18"
+    },
+    {
+      "id": "19",
+      "title": "Data Leakage, Bias and Generalisation",
+      "domain": "evaluation",
+      "lab": "LAB-19"
+    },
+    {
+      "id": "20",
+      "title": "Large Language Models and Predictive Intelligence",
+      "domain": "agents",
+      "lab": "LAB-20"
+    },
+    {
+      "id": "21",
+      "title": "Agent Architectures and Agent Harness Engineering",
+      "domain": "agents",
+      "lab": "LAB-21"
+    },
+    {
+      "id": "22",
+      "title": "Skills, Presets, Tools and Specialised Subagents",
+      "domain": "agents",
+      "lab": "LAB-22"
+    },
+    {
+      "id": "23",
+      "title": "From Natural Language to Machine Learning Specifications",
+      "domain": "agents",
+      "lab": "LAB-23"
+    },
+    {
+      "id": "24",
+      "title": "Agentic Workflows and Autonomous Experimentation",
+      "domain": "agents",
+      "lab": "LAB-24"
+    },
+    {
+      "id": "25",
+      "title": "Designing an Agentic Machine Learning Platform",
+      "domain": "integration",
+      "lab": "LAB-25"
+    },
+    {
+      "id": "26",
+      "title": "Building the ML Execution Service",
+      "domain": "integration",
+      "lab": "LAB-26"
+    },
+    {
+      "id": "27",
+      "title": "MCP Servers and Machine Learning Tool Contracts",
+      "domain": "integration",
+      "lab": "LAB-27"
+    },
+    {
+      "id": "28",
+      "title": "Autonomous Data and Feature Engineering Agents",
+      "domain": "integration",
+      "lab": "LAB-28"
+    },
+    {
+      "id": "29",
+      "title": "Autonomous Training and Model Selection Agents",
+      "domain": "integration",
+      "lab": "LAB-29"
+    },
+    {
+      "id": "30",
+      "title": "Independent Model Validation Agents",
+      "domain": "integration",
+      "lab": "LAB-30"
+    },
+    {
+      "id": "31",
+      "title": "Predictive Models as Reusable Agent Capabilities",
+      "domain": "integration",
+      "lab": "LAB-31"
+    },
+    {
+      "id": "32",
+      "title": "Containerisation and Computational Isolation",
+      "domain": "production",
+      "lab": "LAB-32"
+    },
+    {
+      "id": "33",
+      "title": "Distributed Training and CPU/GPU Infrastructure",
+      "domain": "production",
+      "lab": "LAB-33"
+    },
+    {
+      "id": "34",
+      "title": "Experiment Tracking and Model Registries",
+      "domain": "production",
+      "lab": "LAB-34"
+    },
+    {
+      "id": "35",
+      "title": "Model Serving and Prediction APIs",
+      "domain": "production",
+      "lab": "LAB-35"
+    },
+    {
+      "id": "36",
+      "title": "Continuous Monitoring, Drift and Retraining",
+      "domain": "production",
+      "lab": "LAB-36"
+    },
+    {
+      "id": "37",
+      "title": "Security, Governance and Multi-Tenant Architectures",
+      "domain": "production",
+      "lab": "LAB-37"
+    },
+    {
+      "id": "38",
+      "title": "Predictive Agent, Model and Skill Routing",
+      "domain": "routing",
+      "lab": "LAB-38"
+    },
+    {
+      "id": "39",
+      "title": "Predicting Agent Failures, Costs and Quality",
+      "domain": "routing",
+      "lab": "LAB-39"
+    },
+    {
+      "id": "40",
+      "title": "Predictive Context and Memory Management",
+      "domain": "routing",
+      "lab": "LAB-40"
+    },
+    {
+      "id": "41",
+      "title": "Benchmarking Predictive Agentic Architectures",
+      "domain": "benchmark",
+      "lab": "LAB-41"
+    },
+    {
+      "id": "42",
+      "title": "Building a Complete Prompt-to-Prediction Platform",
+      "domain": "benchmark",
+      "lab": "LAB-42"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "EXP-01",
+      "title": "Classical ML Benchmark",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-02",
+      "title": "Data Quality Impact",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-03",
+      "title": "Feature Engineering",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-04",
+      "title": "Data Leakage",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-05",
+      "title": "AutoML vs Manual ML",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-06",
+      "title": "LLM vs Predictive ML",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-07",
+      "title": "Prompt-to-ML",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-08",
+      "title": "Single-Agent vs Multi-Agent ML",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-09",
+      "title": "Skills vs Presets vs Subagents",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-10",
+      "title": "Autonomous Model Selection",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-11",
+      "title": "Independent Validation",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-12",
+      "title": "Predictive Skill Routing",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-13",
+      "title": "Predictive Failure Detection",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-14",
+      "title": "Cost and Latency Prediction",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-15",
+      "title": "Predictive Context Management",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-16",
+      "title": "Architecture Scalability",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-17",
+      "title": "Model Drift and Retraining",
+      "status": "PLANNED"
+    },
+    {
+      "id": "EXP-18",
+      "title": "End-to-End Benchmark",
+      "status": "PLANNED"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PROJECT-01",
+      "title": "Sales Forecasting",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-02",
+      "title": "Customer Churn",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-03",
+      "title": "Anomaly Detection",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-04",
+      "title": "Agentic AutoML",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-05",
+      "title": "Intelligent Agent Router",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-06",
+      "title": "Agent Failure Predictor",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-07",
+      "title": "Predictive Agent Memory",
+      "status": "PLANNED"
+    },
+    {
+      "id": "PROJECT-08",
+      "title": "Prompt-to-Prediction Platform",
+      "status": "PLANNED"
+    }
+  ],
+  "repositories": [
+    "danraid/Machine-Learning-for-Agentic-AI-Systems",
+    "danraid/Machine-Learning-for-Agentic-AI-Systems-Labs",
+    "danraid/Agentic-ML-Platform",
+    "danraid/Predictive-Intelligence-in-Agentic-AI-Systems"
+  ],
+  "release_authorised": false
+}

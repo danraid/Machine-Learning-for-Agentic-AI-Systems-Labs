@@ -1,0 +1,42 @@
+[
+  {
+    "id": "PROJECT-01",
+    "title": "Sales Forecasting",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-02",
+    "title": "Customer Churn",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-03",
+    "title": "Anomaly Detection",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-04",
+    "title": "Agentic AutoML",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-05",
+    "title": "Intelligent Agent Router",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-06",
+    "title": "Agent Failure Predictor",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-07",
+    "title": "Predictive Agent Memory",
+    "status": "PLANNED"
+  },
+  {
+    "id": "PROJECT-08",
+    "title": "Prompt-to-Prediction Platform",
+    "status": "PLANNED"
+  }
+]
