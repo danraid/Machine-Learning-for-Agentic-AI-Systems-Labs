@@ -189,66 +189,66 @@
     "id": "LAB-32",
     "title": "Containerisation and Computational Isolation",
     "chapter": "32",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-33",
     "title": "Distributed Training and CPU/GPU Infrastructure",
     "chapter": "33",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-34",
     "title": "Experiment Tracking and Model Registries",
     "chapter": "34",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-35",
     "title": "Model Serving and Prediction APIs",
     "chapter": "35",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-36",
     "title": "Continuous Monitoring, Drift and Retraining",
     "chapter": "36",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-37",
     "title": "Security, Governance and Multi-Tenant Architectures",
     "chapter": "37",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-38",
     "title": "Predictive Agent, Model and Skill Routing",
     "chapter": "38",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-39",
     "title": "Predicting Agent Failures, Costs and Quality",
     "chapter": "39",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-40",
     "title": "Predictive Context and Memory Management",
     "chapter": "40",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-41",
     "title": "Benchmarking Predictive Agentic Architectures",
     "chapter": "41",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-42",
     "title": "Building a Complete Prompt-to-Prediction Platform",
     "chapter": "42",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   }
 ]
