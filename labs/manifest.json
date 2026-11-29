@@ -3,49 +3,49 @@
     "id": "LAB-01",
     "title": "Introduction to Artificial Intelligence and Machine Learning",
     "chapter": "01",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-02",
     "title": "Linear Algebra for Machine Learning",
     "chapter": "02",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-03",
     "title": "Probability and Statistics",
     "chapter": "03",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-04",
     "title": "Calculus, Gradient Descent and Optimisation",
     "chapter": "04",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-05",
     "title": "Information Theory and Loss Functions",
     "chapter": "05",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-06",
     "title": "Data Analysis and Exploratory Data Analysis",
     "chapter": "06",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-07",
     "title": "Data Preprocessing and Feature Engineering",
     "chapter": "07",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-08",
     "title": "Linear and Logistic Regression",
     "chapter": "08",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-09",
