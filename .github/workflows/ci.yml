@@ -2,7 +2,7 @@ name: Sequential laboratory validation
 on:
   push:
     branches: [main]
-    paths: ['labs/**','tests/**','scripts/**','requirements.txt','.github/workflows/ci.yml']
+    paths: ['labs/**','projects/**','tests/**','scripts/**','requirements.txt','.github/workflows/ci.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,8 +28,15 @@ jobs:
           OMP_NUM_THREADS: '1'
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
+      - name: Validate eight integrative projects
+        if: always()
+        run: python scripts/validate_projects.py
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: laboratory-validation
-          path: evidence/lab-validation.json
+          name: laboratory-and-project-validation
+          path: evidence/
