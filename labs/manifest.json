@@ -117,73 +117,73 @@
     "id": "LAB-20",
     "title": "Large Language Models and Predictive Intelligence",
     "chapter": "20",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-21",
     "title": "Agent Architectures and Agent Harness Engineering",
     "chapter": "21",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-22",
     "title": "Skills, Presets, Tools and Specialised Subagents",
     "chapter": "22",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-23",
     "title": "From Natural Language to Machine Learning Specifications",
     "chapter": "23",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-24",
     "title": "Agentic Workflows and Autonomous Experimentation",
     "chapter": "24",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-25",
     "title": "Designing an Agentic Machine Learning Platform",
     "chapter": "25",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-26",
     "title": "Building the ML Execution Service",
     "chapter": "26",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-27",
     "title": "MCP Servers and Machine Learning Tool Contracts",
     "chapter": "27",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-28",
     "title": "Autonomous Data and Feature Engineering Agents",
     "chapter": "28",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-29",
     "title": "Autonomous Training and Model Selection Agents",
     "chapter": "29",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-30",
     "title": "Independent Model Validation Agents",
     "chapter": "30",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-31",
     "title": "Predictive Models as Reusable Agent Capabilities",
     "chapter": "31",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-32",
