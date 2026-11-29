@@ -51,67 +51,67 @@
     "id": "LAB-09",
     "title": "Decision Trees and Random Forests",
     "chapter": "09",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-10",
     "title": "Gradient Boosting, XGBoost and LightGBM",
     "chapter": "10",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-11",
     "title": "Support Vector Machines and Nearest Neighbours",
     "chapter": "11",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-12",
     "title": "Clustering and Dimensionality Reduction",
     "chapter": "12",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-13",
     "title": "Time-Series Analysis and Forecasting",
     "chapter": "13",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-14",
     "title": "Neural Networks and Deep Learning",
     "chapter": "14",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-15",
     "title": "Experimental Design and Reproducibility",
     "chapter": "15",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-16",
     "title": "Model Evaluation and Statistical Validation",
     "chapter": "16",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-17",
     "title": "Hyperparameter Optimisation and AutoML",
     "chapter": "17",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-18",
     "title": "Explainability, Uncertainty and Model Reliability",
     "chapter": "18",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-19",
     "title": "Data Leakage, Bias and Generalisation",
     "chapter": "19",
-    "status": "PLANNED"
+    "status": "IMPLEMENTED_PENDING_RUN_EVIDENCE"
   },
   {
     "id": "LAB-20",
