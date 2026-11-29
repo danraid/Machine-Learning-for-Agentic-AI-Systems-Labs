@@ -10,3 +10,6 @@ class ProjectTest(unittest.TestCase):
   self.assertEqual(a["routed"]["abstained"],a["fixed"]["abstained"])
   self.assertEqual(m["feasible_choice"]([0.,0.,0.],.1),-1)
   self.assertEqual(m["feasible_choice"]([5.,1.,0.],.5),1)
+  with self.assertRaises(ValueError):m["feasible_choice"]([1.,2.],.5)
+  with self.assertRaises(ValueError):m["feasible_choice"]([1.,float("nan"),3.],.5)
+  with self.assertRaises(ValueError):m["feasible_choice"]([1.,2.,3.],-1.)

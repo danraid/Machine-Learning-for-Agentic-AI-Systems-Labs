@@ -8,6 +8,8 @@ def data(seed=42):
  caps=np.array([.1,.2,.5,.9])[r.integers(0,4,len(x))]
  return x,utility,caps
 def feasible_choice(est,cap):
+ est=np.asarray(est,dtype=float)
+ if est.shape!=COST.shape or not np.all(np.isfinite(est)) or isinstance(cap,(bool,np.bool_)) or not isinstance(cap,(int,float,np.integer,np.floating)) or not np.isfinite(cap) or cap<0:raise ValueError("invalid routing input")
  allowed=np.flatnonzero(COST<=cap)
  return int(allowed[np.argmin(est[allowed])]) if len(allowed) else -1
 def run(seed=42):
